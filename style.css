@@ -1,0 +1,40 @@
+.text{
+    color:rgb(0, 0, 0);
+    font-weight: 900;
+   
+   
+}
+.abt{
+    text-decoration: underline cornflowerblue;
+
+}
+
+.d3{
+    text-align: center;
+}
+.op{
+    color: rgb(0, 0, 0);
+    background-color: yellow;
+    font-size: larger;
+    font-weight: bolder;
+    
+}
+.st{
+
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    color: blue;
+}
+.tt1{
+    text-align: center;
+}
+.btn{
+    background: blue;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
